@@ -359,7 +359,13 @@ scraper can mirror resized images to the same static host.
 
 ## 10. Open questions
 1. Which CMS/platform hosts the site, and does it expose an API or event/sermon
-   feeds? (Phase 0)
+   feeds? (Phase 0) Early signal (2026-12-13): `/wp-json/` returned a 404 page
+   styled with GoDaddy's hosting assets, so the site is probably **not**
+   WordPress and is likely on GoDaddy hosting or Website Builder. If so, there's
+   no content API, and typed HTML extractors (§5.2 step 2) do most of the work.
+   Requests from cloud IPs were mostly reset at the TLS handshake, so the
+   scraper needs retries with backoff, and may need to run from a runner the
+   host doesn't block.
 2. Are events managed in a separate tool (Planning Center / Church Center /
    Google Calendar)? If so, use that feed directly.
 3. Is there a sermon podcast (audio RSS) besides YouTube?
