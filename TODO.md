@@ -1,5 +1,7 @@
 # PBCC App Version 2: Native Content Migration
 
+> Full design: [docs/SPEC.md](docs/SPEC.md)
+
 The goal of Version 2 is to move away from using `WebView` for primary content and instead deliver a fully native Flutter experience. This ensures compliance with App Store Guideline 4.2 (Minimum Functionality) and provides a superior user experience.
 
 ## Phase 1: Research & Content Mapping
